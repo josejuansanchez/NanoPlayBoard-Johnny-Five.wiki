@@ -3,3 +3,4 @@
 
 ### IoT
 * https://github.com/phodal/awesome-iot
+* https://www.npmjs.com/package/iot-dashboard
