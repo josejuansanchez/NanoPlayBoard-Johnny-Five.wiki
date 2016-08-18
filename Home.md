@@ -24,6 +24,9 @@
 * https://github.com/phodal/awesome-iot
 * https://www.npmjs.com/package/iot-dashboard
 
+### MQTT
+* https://github.com/julianduque/iot-workshop
+
 ### Morris.js
 * http://morrisjs.github.io
 
