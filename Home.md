@@ -35,3 +35,6 @@
 
 ### Web
 * https://github.com/nodejs/nodejs.org
+
+### Cylon.js
+* https://cylonjs.com
