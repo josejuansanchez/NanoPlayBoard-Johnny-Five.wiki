@@ -38,3 +38,6 @@
 
 ### Cylon.js
 * https://cylonjs.com
+
+### NodeBots
+* http://nodebots.io
