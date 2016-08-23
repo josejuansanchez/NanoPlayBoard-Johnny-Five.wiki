@@ -1,0 +1,1 @@
+* [MIDI Monitor](https://www.snoize.com/MIDIMonitor/) is an app to display MIDI signals going in and out of your Mac.
