@@ -2,7 +2,8 @@
 * [MIDI Monitor](https://www.snoize.com/MIDIMonitor/) is an app to display MIDI signals going in and out of your Mac.
 * [Arduino. MIDI Note Player](https://www.arduino.cc/en/Tutorial/Midi)
 * [LAB: MIDI output using an Arduino](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-midi-output-using-an-arduino/).
-
+* [HIDUINO](http://www.dimitridiakopoulos.com/hiduino.html)
+* https://github.com/ddiakopoulos/hiduino
 
 ### Android
 * https://github.com/googlesamples/android-MidiSynth
